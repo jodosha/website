@@ -2,6 +2,12 @@
   "social": [
     {
       "source": "bluesky",
+      "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n3boaixfl22n",
+      "text": "Moon MCHN v0.3.0 is out.\n\nBreaking: mounts are no longer staged. Every host mount is now a live view of its directory.\n\nResponse to RUSTSEC-2026-0592.\n\n`cargo install moonmchn-cli --locked`\n\nhttps://github.com/galaxyloop-labs/moonmchn/releases/tag/v0.3.0\n\n#security #microvm #sand",
+      "created_at": "2026-11-27"
+    },
+    {
+      "source": "bluesky",
       "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n2ntxffiec2r",
       "text": "Moon MCHN v0.2.1 fixes a bug where a machine (VM) could fill up your computer’s disk (host) simply by repeatedly attempting to access a destination it wasn’t allowed to.\n\nhttps://lucaguidi.com/2026/11/19/moon-mchn-denied-requests-could-fill-the-hosts-disk/\n\n#security #microvm #sa",
       "created_at": "2026-11-19"
