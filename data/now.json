@@ -2,6 +2,12 @@
   "social": [
     {
       "source": "bluesky",
+      "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n3r2zfwcwc2u",
+      "text": "Moon MCHN v0.3.1 fixes a security bug: code on one machine (VM) could block connections on other machines.\n\nThe host runs at most 32 DNS lookups at once, shared by all machines. A guest could hold all 32.\n\nhttps://lucaguidi.com/2026/12/03/moon-mchn-egress-filter-saturation/\n\n#sec",
+      "created_at": "2026-12-03"
+    },
+    {
+      "source": "bluesky",
       "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n3boaixfl22n",
       "text": "Moon MCHN v0.3.0 is out.\n\nBreaking: mounts are no longer staged. Every host mount is now a live view of its directory.\n\nResponse to RUSTSEC-2026-0592.\n\n`cargo install moonmchn-cli --locked`\n\nhttps://github.com/galaxyloop-labs/moonmchn/releases/tag/v0.3.0\n\n#security #microvm #sand",
       "created_at": "2026-11-27"
