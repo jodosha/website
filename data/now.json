@@ -2,6 +2,12 @@
   "social": [
     {
       "source": "bluesky",
+      "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n56yl3qyk223",
+      "text": "Moon MCHN v0.4.0 is out.\n\nMachines (VMs) are now durable: `mchn stop` keeps their disk.\n\nSecurity file system hardening for the default machine image.\n\nhttps://lucaguidi.com/2026/12/21/moon-mchn-v0.4.0-durable-machines-and-root-owned-system-binaries/\n\n#security #microvm #sandbox ",
+      "created_at": "2026-12-21"
+    },
+    {
+      "source": "bluesky",
       "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n4cpfqlc522m",
       "text": "AI labs found weaknesses in elliptic curve cryptography. We can no longer assume classical encryption is secure.\n\nI reviewed Moon MCHN to assert what's safe, what's not, and what I'll fix 👇\n\nhttps://lucaguidi.com/2026/12/10/moon-mchn-the-path-towards-post-quantum-encryption/\n\n#P",
       "created_at": "2026-12-10"
