@@ -2,6 +2,12 @@
   "social": [
     {
       "source": "bluesky",
+      "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n5bmcfudus2t",
+      "text": "Moon MCHN v0.5.0 is out.\n\nThe default machine image now ships common tools and a login environment.\n\nhttps://github.com/galaxyloop-labs/moonmchn/releases/tag/v0.5.0\n\n#security #microvm #sandbox #ai #agent #rust #opensource #indiehacker #OSS #buildinpublic #linux #nix #secops",
+      "created_at": "2026-12-22"
+    },
+    {
+      "source": "bluesky",
       "url": "https://bsky.app/profile/jodosha.bsky.social/post/3n56yl3qyk223",
       "text": "Moon MCHN v0.4.0 is out.\n\nMachines (VMs) are now durable: `mchn stop` keeps their disk.\n\nSecurity file system hardening for the default machine image.\n\nhttps://lucaguidi.com/2026/12/21/moon-mchn-v0.4.0-durable-machines-and-root-owned-system-binaries/\n\n#security #microvm #sandbox ",
       "created_at": "2026-12-21"
